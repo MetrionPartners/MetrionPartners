@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Encuentra docentes, asesores, especialistas técnicos y creativos. Describe lo que necesitas y conecta con profesionales independientes en MetrionPartners."
+    content="Encuentra docentes, asesores y especialistas técnicos. Explora perfiles de profesionales independientes y contáctalos directamente en MetrionPartners."
   >
 
   <meta name="theme-color" content="#101a35">
@@ -57,57 +57,40 @@
 
   <main>
 
-    <!-- 1 · PRIORIDAD MÁXIMA: ¿Qué necesitas resolver? -->
+    <!-- 1 · PORTADA: ¿Qué necesitas resolver? -->
     <section class="directory-hero">
       <div class="container directory-hero-inner">
 
         <div class="hero-content">
 
           <span class="hero-badge">
-            Profesionales independientes · Soluciones reales
+            Profesionales independientes · Contacto directo
           </span>
 
           <h1>
-            ¿Qué necesitas Pao?
+            ¿Qué necesitas resolver?
           </h1>
 
           <p>
-            Profesionales independientes listos para ayudarte a aprender,
-            tomar mejores decisiones, resolver lo técnico o crear tus proyectos.
+            Encuentra a un profesional independiente que te ayude a aprender,
+            tomar mejores decisiones o resolver algo técnico.
           </p>
 
-          <form
-            class="directory-search"
-            id="directorySearch"
-            role="search"
-            action="#profesionales"
-            method="get"
-          >
-
-            <label
-              class="visually-hidden"
-              for="professionalQuery"
-            >
-              Buscar por servicio, área o especialidad
-            </label>
-
-            <input
-              type="search"
-              id="professionalQuery"
-              name="q"
-              placeholder="¿Qué servicio estás buscando?"
-              autocomplete="off"
-              aria-controls="professionalGrid"
-            >
-
-            <button class="btn" type="submit">
-              Buscar
-            </button>
-
-          </form>
+          <!-- Accesos directos a las categorías (reemplaza al buscador) -->
+          <div class="hero-actions">
+            <a class="btn" href="categorias/docentes.html">
+              Quiero aprender
+            </a>
+            <a class="btn btn-outline" href="categorias/asesores.html">
+              Necesito asesoría
+            </a>
+            <a class="btn btn-outline" href="categorias/especialistas.html">
+              Tengo un problema técnico
+            </a>
+          </div>
 
           <p class="hero-note">
-            Docencia · Asesoría · Tecnología · Creación y más
+            Docencia · Asesoría · Tecnología
           </p>
 
         </div>
@@ -153,7 +136,7 @@
     </section>
 
 
-    <!-- 2 · EXPLORAR SOLUCIONES -->
+    <!-- 2 · TIPOS DE AYUDA (categorías con profesionales) -->
     <section
       class="categories-section"
       id="soluciones"
@@ -173,8 +156,8 @@
             </h2>
 
             <p>
-              Elige la categoría que mejor describe tu necesidad.
-              Te llevaremos a los profesionales disponibles.
+              Elige la categoría que mejor describe tu necesidad
+              y accede directamente a los profesionales.
             </p>
           </div>
         </div>
@@ -203,20 +186,13 @@
             <span class="category-arrow" aria-hidden="true">↗</span>
           </a>
 
-          <a class="category-item solution-card" href="#profesionales">
-            <span class="category-icon" aria-hidden="true">✦</span>
-            <span class="category-name">Crear o producir</span>
-            <span class="category-desc">Diseño, audio, fotografía y proyectos creativos</span>
-            <span class="category-arrow" aria-hidden="true">↗</span>
-          </a>
-
         </div>
 
       </div>
     </section>
 
 
-    <!-- 3 · PROFESIONALES DESTACADOS -->
+    <!-- 3 · PROFESIONAL DESTACADO (solo perfiles reales) -->
     <section
       class="directory-section"
       id="profesionales"
@@ -226,44 +202,26 @@
       <div class="container directory-container">
 
         <div class="directory-heading">
-
           <div>
             <span class="section-eyebrow">
               Contacto directo
             </span>
 
             <h2 id="directoryTitle">
-              Profesionales destacados
+              Profesional destacado
             </h2>
 
             <p>
-              Perfiles reales con sus especialidades, servicios y medios de contacto.
-              Elige a quién consultar.
+              Estamos incorporando a los primeros profesionales del directorio.
+              Por ahora puedes conocer y contactar a:
             </p>
           </div>
-
-          <span
-            class="result-count"
-            id="resultCount"
-            aria-live="polite"
-          >
-            7 perfiles de muestra
-          </span>
-
         </div>
 
-
-        <div class="directory-demo-notice">
-          Los perfiles identificados como ejemplos son ilustrativos.
-        </div>
-
-        <div class="directory-grid" id="professionalGrid">
+        <div class="directory-grid featured-grid" id="professionalGrid">
 
           <!-- PERFIL REAL: FUNDADOR -->
-          <article
-            class="professional-card founder-card"
-            data-search="fundador docente asesor finanzas informática ingeniería de audio producción musical tecnología programación"
-          >
+          <article class="professional-card founder-card">
             <div class="profile-picture">
               <img
                 src="img/fundador.png"
@@ -271,7 +229,7 @@
                 class="profile-photo"
                 width="400"
                 height="400"
-                loading="eager"
+                loading="lazy"
               >
             </div>
 
@@ -289,188 +247,23 @@
               <span>Audio profesional</span>
             </div>
 
-            <a href="#contacto" class="profile-button">
+            <!-- Contacto directo con el profesional.
+                 Cambia este enlace por WhatsApp u otro medio si lo prefieres. -->
+            <a
+              href="mailto:contacto@metrionpartners.com?subject=Consulta%20para%20Dio%20Josue%20Salazar%20Medina"
+              class="profile-button"
+            >
               Contactar <span aria-hidden="true">→</span>
             </a>
           </article>
 
-
-          <!-- EJEMPLO: DOCENCIA -->
-          <article
-            class="professional-card"
-            data-search="docencia matemáticas ciencias educación asesoría académica clases cursos"
-          >
-            <div class="profile-picture profile-placeholder-box">
-              <span aria-hidden="true">Do</span>
-            </div>
-
-            <span class="profile-status">Ejemplo · Docencia</span>
-            <h3>Perfil de docente</h3>
-
-            <p class="profile-role">
-              Matemáticas y ciencias
-            </p>
-
-            <div class="profile-tags">
-              <span>Matemáticas</span>
-              <span>Ciencias</span>
-            </div>
-
-            <a href="categorias/docentes.html" class="profile-button">
-              Ver docentes <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-
-          <!-- EJEMPLO: ASESORÍA -->
-          <article
-            class="professional-card"
-            data-search="asesoría finanzas contabilidad impuestos administración orientación"
-          >
-            <div class="profile-picture profile-placeholder-box">
-              <span aria-hidden="true">$</span>
-            </div>
-
-            <span class="profile-status">Ejemplo · Asesoría</span>
-            <h3>Perfil de asesor</h3>
-
-            <p class="profile-role">
-              Finanzas y contabilidad
-            </p>
-
-            <div class="profile-tags">
-              <span>Finanzas</span>
-              <span>Contabilidad</span>
-            </div>
-
-            <a href="categorias/asesores.html" class="profile-button">
-              Ver asesores <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-
-          <!-- EJEMPLO: TECNOLOGÍA -->
-          <article
-            class="professional-card"
-            data-search="ingeniería sistemas programación tecnología software informática técnico"
-          >
-            <div class="profile-picture profile-placeholder-box">
-              <span aria-hidden="true">&lt;/&gt;</span>
-            </div>
-
-            <span class="profile-status">Ejemplo · Técnico</span>
-            <h3>Especialista tecnológico</h3>
-
-            <p class="profile-role">
-              Sistemas y programación
-            </p>
-
-            <div class="profile-tags">
-              <span>Programación</span>
-              <span>Sistemas</span>
-            </div>
-
-            <a href="categorias/especialistas.html" class="profile-button">
-              Ver especialistas <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-
-          <!-- EJEMPLO: AUDIO / CREACIÓN -->
-          <article
-            class="professional-card"
-            data-search="producción musical ingeniería audio sonido grabación mezcla crear producir"
-          >
-            <div class="profile-picture profile-placeholder-box">
-              <span aria-hidden="true">♫</span>
-            </div>
-
-            <span class="profile-status">Ejemplo · Creación</span>
-            <h3>Especialista en audio</h3>
-
-            <p class="profile-role">
-              Producción musical y sonido
-            </p>
-
-            <div class="profile-tags">
-              <span>Audio</span>
-              <span>Producción</span>
-            </div>
-
-            <a href="#profesionales" class="profile-button">
-              Ver perfiles <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-
-          <!-- EJEMPLO: CONSULTORÍA -->
-          <article
-            class="professional-card"
-            data-search="consultoría estrategia negocios administración organización empresarial asesoría"
-          >
-            <div class="profile-picture profile-placeholder-box">
-              <span aria-hidden="true">↗</span>
-            </div>
-
-            <span class="profile-status">Ejemplo · Consultoría</span>
-            <h3>Perfil de consultor</h3>
-
-            <p class="profile-role">
-              Estrategia y negocios
-            </p>
-
-            <div class="profile-tags">
-              <span>Estrategia</span>
-              <span>Negocios</span>
-            </div>
-
-            <a href="categorias/asesores.html" class="profile-button">
-              Ver asesores <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-
-          <!-- EJEMPLO: BIENESTAR -->
-          <article
-            class="professional-card"
-            data-search="salud bienestar orientación servicios profesionales"
-          >
-            <div class="profile-picture profile-placeholder-box">
-              <span aria-hidden="true">+</span>
-            </div>
-
-            <span class="profile-status">Ejemplo · Bienestar</span>
-            <h3>Especialista en bienestar</h3>
-
-            <p class="profile-role">
-              Salud y bienestar
-            </p>
-
-            <div class="profile-tags">
-              <span>Salud</span>
-              <span>Bienestar</span>
-            </div>
-
-            <a href="#profesionales" class="profile-button">
-              Ver perfiles <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-        </div>
-
-        <div class="no-results" id="noResults" hidden>
-          <h3>No encontramos coincidencias</h3>
-          <p>Prueba con otro nombre, especialidad o área de conocimiento.</p>
-          <button class="btn" id="clearSearch" type="button">
-            Ver todos los perfiles
-          </button>
         </div>
 
       </div>
     </section>
 
 
-    <!-- 4 · CONFIANZA: Cómo funciona -->
+    <!-- 4 · CÓMO FUNCIONA (3 pasos, pensados para el cliente) -->
     <section
       class="categories-section trust-section"
       id="como-funciona"
@@ -482,7 +275,7 @@
         <div class="directory-heading">
           <div>
             <span class="section-eyebrow">
-              Transparencia
+              Así funciona
             </span>
 
             <h2 id="trustTitle">
@@ -490,7 +283,7 @@
             </h2>
 
             <p>
-              Así funciona el directorio y cómo puedes contactar a cada profesional.
+              Tres pasos para pasar de la necesidad al contacto.
             </p>
           </div>
         </div>
@@ -499,19 +292,17 @@
 
           <div class="category-item trust-card">
             <span class="category-icon" aria-hidden="true">1</span>
-            <span class="category-name">Describe tu necesidad</span>
+            <span class="category-name">Elige el tipo de ayuda</span>
             <span class="category-desc">
-              Usa el buscador o elige el tipo de ayuda que buscas.
-              Te mostramos perfiles relevantes.
+              Selecciona la categoría que se ajusta a lo que necesitas.
             </span>
           </div>
 
           <div class="category-item trust-card">
             <span class="category-icon" aria-hidden="true">2</span>
-            <span class="category-name">Revisa perfiles reales</span>
+            <span class="category-name">Revisa el perfil</span>
             <span class="category-desc">
-              Cada profesional publica sus especialidades,
-              experiencia y servicios de forma clara.
+              Conoce sus especialidades, servicios y experiencia.
             </span>
           </div>
 
@@ -521,15 +312,6 @@
             <span class="category-desc">
               Habla con el profesional sin intermediarios.
               Tú decides con quién trabajar.
-            </span>
-          </div>
-
-          <div class="category-item trust-card">
-            <span class="category-icon" aria-hidden="true">4</span>
-            <span class="category-name">Generas una oportunidad</span>
-            <span class="category-desc">
-              El profesional recibe una oportunidad de trabajo.
-              Tú obtienes la ayuda que necesitabas.
             </span>
           </div>
 
@@ -616,8 +398,8 @@
 
         <div class="contact-actions">
 
-          <a href="#profesionales" class="btn">
-            Ver profesionales
+          <a href="#soluciones" class="btn">
+            Ver tipos de ayuda
           </a>
 
           <a
@@ -668,80 +450,9 @@
   </footer>
 
 
-  <!-- JAVASCRIPT PRINCIPAL -->
+  <!-- JAVASCRIPT PRINCIPAL (menú móvil). El buscador de main.js queda
+       inactivo porque esta página ya no incluye el formulario de búsqueda. -->
   <script src="js/main.js"></script>
-
-  <!-- Búsqueda simple (se mantiene para cuando haya más perfiles) -->
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-      const form = document.getElementById("directorySearch");
-      const input = document.getElementById("professionalQuery");
-      const grid = document.getElementById("professionalGrid");
-      const count = document.getElementById("resultCount");
-      const noResults = document.getElementById("noResults");
-      const clearButton = document.getElementById("clearSearch");
-
-      if (!form || !input || !grid || !count || !noResults) return;
-
-      const cards = Array.from(
-        grid.querySelectorAll(".professional-card")
-      );
-
-      function normalize(value) {
-        return value
-          .toLocaleLowerCase("es")
-          .normalize("NFD")
-          .replace(/[\u0300-\u036f]/g, "")
-          .trim();
-      }
-
-      function filterProfiles() {
-        const query = normalize(input.value);
-        let visible = 0;
-
-        cards.forEach(function (card) {
-          const searchableText = normalize(
-            card.innerText + " " + (card.dataset.search || "")
-          );
-
-          const matches =
-            query === "" || searchableText.includes(query);
-
-          card.hidden = !matches;
-
-          if (matches) visible++;
-        });
-
-        count.textContent =
-          visible + (visible === 1
-            ? " perfil de muestra"
-            : " perfiles de muestra");
-
-        noResults.hidden = visible !== 0;
-        grid.hidden = visible === 0;
-      }
-
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        filterProfiles();
-
-        document.getElementById("profesionales")
-          .scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-
-      input.addEventListener("input", filterProfiles);
-
-      if (clearButton) {
-        clearButton.addEventListener("click", function () {
-          input.value = "";
-          filterProfiles();
-          input.focus();
-        });
-      }
-
-      filterProfiles();
-    });
-  </script>
 
 </body>
 </html>
