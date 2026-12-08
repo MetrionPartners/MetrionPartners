@@ -1,8 +1,6 @@
-
 /* =========================================================
    METRIONPARTNERS
-   Hoja de estilos principal
-   Compatible con el index.html proporcionado
+   Hoja de estilos principal (única para todo el sitio)
 ========================================================= */
 
 /* 1. VARIABLES Y REINICIO
@@ -435,6 +433,7 @@ section[id] {
 
 
 /* 6. BUSCADOR
+   (se conserva por si se incorpora más adelante)
 --------------------------------------------------------- */
 
 .directory-search {
@@ -1599,11 +1598,11 @@ main > section:not(
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-     }
+}
 
 
 /* =========================================
-   DIRECTORIO PROFESIONAL — AJUSTE VISUAL
+   19. DIRECTORIO PROFESIONAL — AJUSTE VISUAL
    Fotografías circulares
    ========================================= */
 
@@ -1816,4 +1815,55 @@ main > section:not(
   font-size: 0.88rem;
   font-weight: 500;
   line-height: 1.45;
+}
+
+
+/* =========================================================
+   20. AJUSTES DEL INICIO
+   - botones de categoría en la portada
+   - 3 columnas en soluciones y "cómo funciona"
+   - un único perfil destacado
+========================================================= */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.directory-hero .hero-actions .btn {
+  min-height: 52px;
+}
+
+.category-grid.solutions-grid,
+.category-grid.trust-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.directory-grid.featured-grid {
+  grid-template-columns: minmax(0, 400px);
+}
+
+@media (max-width: 768px) {
+  .category-grid.solutions-grid,
+  .category-grid.trust-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 22px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .directory-grid.featured-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
