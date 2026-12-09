@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Directorio de profesionales | MetrionPartners</title>
+
+  <meta
+    name="description"
+    content="Directorio de profesionales seleccionados de MetrionPartners. Elige un área y contacta directamente al profesional."
+  >
+
+  <meta name="theme-color" content="#101a35">
+  <meta name="robots" content="index, follow">
+
+  <!-- Esta página está dentro de /profesionales/, por eso las rutas suben un nivel (../) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<!-- data-base: prefijo que el script agrega a las rutas de profesionales.js -->
+<body data-base="../">
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="container">
+
+      <a
+        class="logo"
+        href="../index.html"
+        aria-label="MetrionPartners, página de inicio"
+      >
+        Metrion<span>Partners</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        ☰
+      </button>
+
+      <nav id="mainNav" aria-label="Navegación principal">
+        <a href="../index.html">Inicio</a>
+        <a href="../index.html#soluciones">Soluciones</a>
+        <a href="directorio.html" aria-current="page">Directorio</a>
+        <a href="../index.html#membresias">Para profesionales</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- 1 · PRESENTACIÓN Y PESTAÑAS DE ÁREA
+         Las pestañas (#directoryTabs) las crea main.js a partir de
+         js/profesionales.js y solo aparecen si hay 2 o más áreas. -->
+    <section class="directory-hero">
+      <div class="container directory-hero-inner">
+
+        <div class="hero-content">
+
+          <span class="hero-badge">
+            Directorio de profesionales
+          </span>
+
+          <h1>
+            Encuentra al profesional que necesitas
+          </h1>
+
+          <p>
+            Elige un área y contacta directamente al profesional,
+            sin intermediarios.
+          </p>
+
+          <div
+            class="hero-actions"
+            id="directoryTabs"
+            role="group"
+            aria-label="Áreas del directorio"
+            hidden
+          ></div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 2 · LISTA DE PROFESIONALES -->
+    <section
+      class="directory-section"
+      id="directorio"
+      aria-labelledby="directoryTitle"
+    >
+
+      <div class="container directory-container">
+
+        <div class="directory-heading">
+          <div>
+            <span class="section-eyebrow">
+              Contacto directo
+            </span>
+
+            <h2 id="directoryTitle">
+              Profesionales
+            </h2>
+
+            <p>
+              Entra al perfil de cada profesional para conocer sus
+              servicios y contactarlo.
+            </p>
+          </div>
+
+          <span class="result-count" id="resultCount" aria-live="polite"></span>
+        </div>
+
+        <!-- Las tarjetas las crea main.js -->
+        <div class="directory-grid" id="directoryGrid"></div>
+
+        <div class="no-results" id="noResults" hidden>
+          <h3>Aún no hay perfiles para mostrar</h3>
+          <p>Estamos incorporando a los profesionales del directorio.</p>
+        </div>
+
+        <noscript>
+          <p>
+            Para ver el directorio necesitas activar JavaScript en tu
+            navegador. Mientras tanto, puedes escribir a
+            <a href="mailto:contacto@metrionpartners.com">contacto@metrionpartners.com</a>.
+          </p>
+        </noscript>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <a
+        class="logo"
+        href="../index.html"
+        aria-label="MetrionPartners, inicio"
+      >
+        Metrion<span>Partners</span>
+      </a>
+
+      <p>
+        Conectamos personas que necesitan ayuda con profesionales
+        independientes listos para ofrecerla.
+      </p>
+
+      <div class="footer-links">
+        <a href="../index.html#soluciones">Soluciones</a>
+        <a href="directorio.html">Directorio</a>
+        <a href="../index.html#membresias">Para profesionales</a>
+      </div>
+
+      <p class="copyright">
+        © 2026 MetrionPartners. Todos los derechos reservados.
+      </p>
+
+    </div>
+  </footer>
+
+
+  <!-- JAVASCRIPT: primero los datos, después el script principal -->
+  <script src="../js/profesionales.js"></script>
+  <script src="../js/main.js"></script>
+
+</body>
+</html>
