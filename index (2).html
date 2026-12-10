@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MetrionPartners | Encuentra al profesional que necesitas</title>
+
+  <meta
+    name="description"
+    content="Encuentra docentes, asesores y especialistas técnicos. Explora perfiles de profesionales independientes y contáctalos directamente en MetrionPartners."
+  >
+
+  <meta name="theme-color" content="#101a35">
+  <meta name="robots" content="index, follow">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="container">
+
+      <a
+        class="logo"
+        href="index.html"
+        aria-label="MetrionPartners, página de inicio"
+      >
+        Metrion<span>Partners</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        ☰
+      </button>
+
+      <nav id="mainNav" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="#soluciones">Soluciones</a>
+        <a href="profesionales/directorio.html">Directorio</a>
+        <a href="membresias.html">Para profesionales</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- 1 · PORTADA: ¿Qué necesitas resolver? -->
+    <section class="directory-hero">
+      <div class="container directory-hero-inner">
+
+        <div class="hero-content">
+
+          <span class="hero-badge">
+            Profesionales independientes · Contacto directo
+          </span>
+
+          <h1>
+            ¿Qué necesitas resolver?
+          </h1>
+
+          <p>
+            Encuentra a un profesional independiente que te ayude a aprender,
+            tomar mejores decisiones o resolver algo técnico.
+          </p>
+
+          <!-- Acceso al directorio completo de profesionales -->
+          <div class="hero-actions">
+            <a class="btn" href="profesionales/directorio.html">
+              Ver el directorio <span aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-outline" href="#soluciones">
+              Ver tipos de ayuda
+            </a>
+          </div>
+
+          <p class="hero-note">
+            Docencia · Asesoría · Tecnología
+          </p>
+
+        </div>
+
+
+        <!-- TARJETA LATERAL -->
+        <aside class="hero-side-card">
+
+          <div class="hero-card-top">
+            <span class="hero-card-label">
+              ENCUENTRA AL ESPECIALISTA
+            </span>
+
+            <span class="hero-card-icon" aria-hidden="true">
+              ✦
+            </span>
+          </div>
+
+          <h2>
+            La persona adecuada puede cambiarlo todo.
+          </h2>
+
+          <p>
+            Explora perfiles reales, conoce sus especialidades
+            y contacta directamente a quien mejor se adapte a tu necesidad.
+          </p>
+
+          <div class="mini-avatars" aria-hidden="true">
+            <span>Do</span>
+            <span>As</span>
+            <span>Es</span>
+            <span>+</span>
+          </div>
+
+          <a href="#soluciones" class="hero-card-link">
+            Ver tipos de ayuda
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- 2 · TIPOS DE AYUDA (categorías con profesionales) -->
+    <section
+      class="categories-section"
+      id="soluciones"
+      aria-labelledby="solutionsTitle"
+    >
+
+      <div class="container">
+
+        <div class="directory-heading">
+          <div>
+            <span class="section-eyebrow">
+              Explora soluciones
+            </span>
+
+            <h2 id="solutionsTitle">
+              ¿Qué tipo de ayuda necesitas?
+            </h2>
+
+            <p>
+              Elige la categoría que mejor describe tu necesidad
+              y accede directamente a los profesionales.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="category-grid solutions-grid">
+
+          <a class="category-item solution-card" href="profesionales/directorio.html">
+            <span class="category-icon" aria-hidden="true">✎</span>
+            <span class="category-name">Aprender y capacitarme</span>
+            <span class="category-desc">Clases, cursos y preparación académica</span>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="category-item solution-card" href="profesionales/directorio.html">
+            <span class="category-icon" aria-hidden="true">◎</span>
+            <span class="category-name">Recibir asesoría</span>
+            <span class="category-desc">Orientación especializada para tomar decisiones</span>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="category-item solution-card" href="profesionales/directorio.html">
+            <span class="category-icon" aria-hidden="true">⌘</span>
+            <span class="category-name">Resolver algo técnico</span>
+            <span class="category-desc">Informática, programación y tecnología</span>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 3 · PROFESIONAL DESTACADO (solo perfiles reales) -->
+    <section
+      class="directory-section"
+      id="profesionales"
+      aria-labelledby="directoryTitle"
+    >
+
+      <div class="container directory-container">
+
+        <div class="directory-heading">
+          <div>
+            <span class="section-eyebrow">
+              Contacto directo
+            </span>
+
+            <h2 id="directoryTitle">
+              Profesional destacado
+            </h2>
+
+            <p>
+              Estamos incorporando a los primeros profesionales del directorio.
+              Por ahora puedes conocer y contactar a:
+            </p>
+          </div>
+        </div>
+
+        <div class="directory-grid featured-grid" id="professionalGrid">
+
+          <!-- PERFIL REAL: FUNDADOR -->
+          <article class="professional-card founder-card">
+            <div class="profile-picture">
+              <img
+                src="img/fundador.png"
+                alt="Fotografía profesional del fundador de MetrionPartners"
+                class="profile-photo"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
+            </div>
+
+            <span class="profile-status">Fundador</span>
+
+            <h3>Ing. Dio Josue Salazar Medina</h3>
+
+            <p class="profile-role">
+              Docente, asesor y especialista
+            </p>
+
+            <div class="profile-tags">
+              <span>Finanzas</span>
+              <span>Informática</span>
+              <span>Audio profesional</span>
+            </div>
+
+            <!-- Enlace al perfil individual. El contacto directo
+                 se hace desde la página del perfil. -->
+            <a
+              href="profesionales/dio-salazar.html"
+              class="profile-button"
+              aria-label="Ver perfil de Dio Josue Salazar Medina"
+            >
+              Ver perfil <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn" href="profesionales/directorio.html">
+            Ver todos los profesionales <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 4 · CÓMO FUNCIONA (3 pasos, pensados para el cliente) -->
+    <section
+      class="categories-section trust-section"
+      id="como-funciona"
+      aria-labelledby="trustTitle"
+    >
+
+      <div class="container">
+
+        <div class="directory-heading">
+          <div>
+            <span class="section-eyebrow">
+              Así funciona
+            </span>
+
+            <h2 id="trustTitle">
+              Encuentra profesionales con información clara
+            </h2>
+
+            <p>
+              Tres pasos para pasar de la necesidad al contacto.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-grid trust-grid">
+
+          <div class="category-item trust-card">
+            <span class="category-icon" aria-hidden="true">1</span>
+            <span class="category-name">Elige el tipo de ayuda</span>
+            <span class="category-desc">
+              Selecciona la categoría que se ajusta a lo que necesitas.
+            </span>
+          </div>
+
+          <div class="category-item trust-card">
+            <span class="category-icon" aria-hidden="true">2</span>
+            <span class="category-name">Revisa el perfil</span>
+            <span class="category-desc">
+              Conoce sus especialidades, servicios y experiencia.
+            </span>
+          </div>
+
+          <div class="category-item trust-card">
+            <span class="category-icon" aria-hidden="true">3</span>
+            <span class="category-name">Contacta directamente</span>
+            <span class="category-desc">
+              Habla con el profesional sin intermediarios.
+              Tú decides con quién trabajar.
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- MEMBRESÍAS (secundaria) -->
+    <section
+      class="membership-section"
+      id="membresias"
+      aria-labelledby="membershipTitle"
+    >
+
+      <div class="container">
+
+        <div class="membership-panel">
+
+          <div class="membership-content">
+
+            <span class="section-eyebrow">
+              Para profesionales
+            </span>
+
+            <h2 id="membershipTitle">
+              ¿Eres profesional y quieres aparecer aquí?
+            </h2>
+
+            <p>
+              Publica tu perfil, muestra tus servicios y preséntate
+              ante quienes buscan a un profesional seleccionado.
+            </p>
+
+            <ul>
+              <li>Perfil profesional visible en el directorio.</li>
+              <li>Aparición por área y especialidad.</li>
+              <li>Opciones de presencia destacada.</li>
+            </ul>
+
+            <a href="membresias.html" class="btn">
+              Conocer las membresías
+              <span aria-hidden="true">→</span>
+            </a>
+
+          </div>
+
+          <div class="membership-decoration" aria-hidden="true">
+            <div class="membership-orbit orbit-one"></div>
+            <div class="membership-orbit orbit-two"></div>
+            <div class="membership-symbol">M<span>+</span></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section
+      class="contact-section"
+      id="contacto"
+      aria-labelledby="contactTitle"
+    >
+
+      <div class="container contact-inner">
+
+        <div>
+          <span class="section-eyebrow">
+            Conectemos
+          </span>
+
+          <h2 id="contactTitle">
+            ¿Listo para encontrar al profesional adecuado?
+          </h2>
+
+          <p>
+            Explora los perfiles o escríbenos si tienes una consulta
+            sobre el directorio.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+
+          <a href="#soluciones" class="btn">
+            Ver tipos de ayuda
+          </a>
+
+          <a
+            href="mailto:contacto@metrionpartners.com?subject=Informaci%C3%B3n%20sobre%20MetrionPartners"
+            class="btn btn-outline"
+          >
+            Contactar
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <a
+        class="logo"
+        href="index.html"
+        aria-label="MetrionPartners, inicio"
+      >
+        Metrion<span>Partners</span>
+      </a>
+
+      <p>
+        Conectamos personas que necesitan ayuda con profesionales
+        independientes listos para ofrecerla.
+      </p>
+
+      <div class="footer-links">
+        <a href="#soluciones">Soluciones</a>
+        <a href="profesionales/directorio.html">Directorio</a>
+        <a href="membresias.html">Para profesionales</a>
+      </div>
+
+      <p class="copyright">
+        © 2026 MetrionPartners. Todos los derechos reservados.
+      </p>
+
+    </div>
+  </footer>
+
+
+  <!-- JAVASCRIPT PRINCIPAL (menú móvil). El buscador de main.js queda
+       inactivo porque esta página ya no incluye el formulario de búsqueda. -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
